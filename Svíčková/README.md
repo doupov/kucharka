@@ -1,5 +1,7 @@
 # Svíčková – hovězí nebo králičí
 
+🧪 [Laboratorní protokol – alternativní verze](LABORATORNI_PROTOKOL.md)
+
 ## Suroviny
 
 | Surovina | Množství na 1 kg masa |

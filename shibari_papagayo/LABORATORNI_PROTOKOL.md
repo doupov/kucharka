@@ -1,0 +1,88 @@
+# 🧪 PROTOKOLÁRNÍ ZÁZNAM SHP-001
+
+## *Bovinum involutum ligatura japonica*
+
+**Mechanicky předpjatý hovězí kompozit s vícesložkovým jádrem, hydrotermální konverzí a průmyslovou korekcí omáčkové viskozity.**
+
+[Standardní postup](README.md) · [Parametrická surovinová matice](recipe.json)
+
+## I. SUROVINOVÁ MATICE
+
+| Agens | Identifikace | Referenční dávka |
+|---|---|---|
+| Hovězí zadní | *Bos taurus* | 1000 g |
+| Cibule | *Allium cepa* | 250 g |
+| Dijonská hořčice | hořčičná pasta | na potření |
+| Slanina | *Sus scrofa domesticus* | na náplň |
+| Vejce natvrdo | *Gallus gallus domesticus* | na náplň |
+| Kyselá okurka | *Cucumis sativus*, konzervovaná | na náplň |
+| Vídeňský párek | průmyslový válcový masný kompozit | na náplň |
+| Olej | procesní lipidové médium | dle potřeby |
+| Voda | H₂O | dle potřeby |
+| Masox | komerční bujónový koncentrát | podle objemu vody a obalu |
+| Tmavá hotová jíška | průmyslový zahušťovací systém | dle viskozity a obalu |
+| Sůl, pepř | NaCl, *Piper nigrum* | dle chuti |
+| Rýže | *Oryza sativa* | příloha |
+| Kuchyňský provázek | dočasná mechanická fixace | dle potřeby |
+
+Cibulový koeficient vůči masu: 0,25. Množství náplně závisí na geometrii jednotlivých plátků.
+
+## II. BIOMECHANICKÁ FORMACE A LIGATURA
+
+1. Hovězí substrát segmentovat na plátky a mechanicky ztenčit naklepáním.
+2. Aplikovat jemnou dávku soli, pepře a tenkou vrstvu dijonské hořčice.
+3. Deponovat heterogenní jádro ze slaniny, vejce natvrdo, kyselé okurky a vídeňského párku nebo jeho části.
+4. Plátek svinout do kompozitního válcového útvaru.
+5. Stabilizovat geometrii kuchyňským provázkem.
+
+> **Shibari fáze:** Mechanická fixace brání nežádoucí dekompozici závitku během další manipulace. Estetická kvalita uzlů není předmětem validace.
+
+## III. TERMOGENNÍ STABILIZACE
+
+Závitky osmahnout ze všech stran na oleji a přemístit do dušicího reaktoru. Účelem je povrchové zhnědnutí a tvorba aromatických produktů Maillardových reakcí.
+
+Cibuli samostatně fritovat dohněda ve vysoké hladině oleje. Mechanicky přefiltrovat, nechat okapat a přidat k závitkům. Zbylý olej není součástí omáčkové matice; po vychladnutí jej předat jako použitý kuchyňský olej.
+
+## IV. HYDROTERMÁLNÍ KONVERZE
+
+| Parametr | Hodnota |
+|---|---|
+| Extrakční médium | voda, dle potřeby |
+| Reaktor | zakrytý hrnec |
+| Teplota komory | 150 °C |
+| Čas | do změknutí masa, podle velikosti závitků |
+
+Po ukončení konverze vyjmout závitky a odstranit veškeré fixační provázky.
+
+## V. PRŮMYSLOVÁ POSTPRODUKCE ANEB KUCHAŘSKÝ HELL
+
+### Fáze A – externí senzorický korekční modul
+
+Do omáčky aplikovat Masox podle skutečného množství přidané vody a dávkovacího algoritmu výrobce na obalu.
+
+### Fáze B – externí reologický korekční modul
+
+Přidat hotovou tmavou jíšku podle návodu a požadované hustoty. Škrobová složka při odpovídajícím zahřátí stabilizuje viskozitu omáčky.
+
+### Fáze C – závěrečná kalibrace
+
+Korigovat pepř a sůl až po přidání Masoxu, který sám obsahuje sůl. Závitky vrátit do omáčky a prohřát.
+
+> Tradiční gastronomický purismus byl v této fázi odpojen od řídicího systému. Externí dodavatel bujónového koncentrátu převzal část senzorické odpovědnosti.
+
+## VI. ŠKROBOVÁ PŘÍLOHA
+
+Podávat s rýží (*Oryza sativa*). Servírovací jednotka sestává z hovězího kompozitu, omáčky a škrobové matrice.
+
+## ✅ CÍLOVÝ ARTEFAKT
+
+Geometricky stabilní závitek s kontrastním kyselým, masným a vaječným jádrem, doplněný tmavou omáčkou.
+
+## VII. MEZINÁRODNÍ TECHNOLOGICKÝ TRANSFER
+
+Kuchařka začíná mít vlastní technologický rukopis. Francouzská hořčice, vídeňský párek, španělský ptáček, japonské svazování, asijská příprava cibule a český Masox. Globalizace dokončena.
+
+## VIII. METROLOGIE PRO DALŠÍ ITERACE
+
+Zaznamenat počet závitků na kilogram masa, hmotnost náplně, objem vody a dávku jíšky. Tyto parametry zatím nejsou pevně stanovené.
+

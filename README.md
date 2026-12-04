@@ -89,3 +89,11 @@ python3 -m http.server 8000
 ```
 
 Otevřít http://localhost:8000.
+
+## Laboratorní protokoly
+
+Alternativní pseudovědecké zpracování stejných receptů:
+
+- [GUL-001 – Hovězí guláš](Gul%C3%A1%C5%A1/LABORATORNI_PROTOKOL.md)
+- [SVC-001 – Svíčková](Sv%C3%AD%C4%8Dkov%C3%A1/LABORATORNI_PROTOKOL.md)
+- [SHP-001 – Shibari Papagayo](shibari_papagayo/LABORATORNI_PROTOKOL.md)

@@ -1,5 +1,7 @@
 # Hovězí guláš – česko-asijská varianta
 
+🧪 [Laboratorní protokol – alternativní verze](LABORATORNI_PROTOKOL.md)
+
 ## Suroviny
 
 | Surovina | Množství |

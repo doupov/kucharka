@@ -1,5 +1,7 @@
 # Shibari Papagayo
 
+🧪 [Laboratorní protokol – alternativní verze](LABORATORNI_PROTOKOL.md)
+
 Španělské ptáčky aneb hovězí závitky svázané provázkem.
 
 ## Suroviny
