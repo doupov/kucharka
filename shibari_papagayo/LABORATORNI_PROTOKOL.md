@@ -54,7 +54,19 @@ Teplotu procesního média průběžně kontrolujeme bezkontaktním infračerven
 
 > **Metrologický paradox:** Teplotní režim je instrumentálně monitorován, ale koncový stupeň Maillardovy reakce zůstává v kompetenci biologického optického senzoru operátora. Okometrie.
 
-Infračervený teploměr měří povrch v zorném poli, nikoliv objemovou teplotu oleje ani průběh chemických reakcí. Lesklé hladiny, odrazy a pára mohou měření zkreslit. Laser pouze vyznačuje směr měření. Konkrétní teplotní prahy nejsou zatím experimentálně zaznamenány.
+Infračervený teploměr měří povrch v zorném poli, nikoliv objemovou teplotu oleje ani průběh chemických reakcí. Lesklé hladiny, odrazy a pára mohou měření zkreslit. Laser pouze vyznačuje směr měření. ### Experimentálně pozorovaný teplotní profil
+
+Hodnoty pocházejí z praktického pozorování operátora pomocí IR teploměru během fritování cibule.
+
+| Indikovaná teplota | Pozorovaný režim |
+|---|---|
+| 89–99 °C | Dehydratace, intenzivní odpařování vody |
+| přibližně 135 °C | Krátké teplotní plató; přechod k výraznějšímu hnědnutí |
+| 140–150 °C | Výrazný rozvoj hnědnutí a praženého aroma (Maillardovy reakce) |
+
+Teplotní plató kolem 135 °C je empirické pozorování, nikoli důkaz konkrétní chemické reakce. Karamelizace a Maillardovy reakce se mohou překrývat a nemají univerzální ostrý teplotní práh. Uvedené hodnoty jsou indikované povrchové teploty konkrétního procesu, nikoli kalibrovaná objemová teplota oleje. Koncový bod v pásmu 140–150 °C určuje operátor podle barvy cibule; samotné dosažení teploty není příkazem k ukončení fritování.
+
+**Regulační strategie HOCS:** IR monitorování teploty + optická zpětná vazba operátora (okometrie). Doby jednotlivých fází zatím nebyly zaznamenány.
 
 ## IV. HYDROTERMÁLNÍ KONVERZE
 
