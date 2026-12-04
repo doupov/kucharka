@@ -6,7 +6,7 @@
 |---|---:|
 | Hovězí kližka | 1 kg |
 | Cibule | 750–1000 g |
-| Vepřové sádlo | 100–125 g |
+| Rostlinný olej | Podle potřeby na restování a samostatné fritování |
 | Česnek | 1 stroužek |
 | Sladká mletá paprika | 3–4 lžíce |
 | Celý kmín | 1 lžička |
@@ -18,13 +18,20 @@
 
 ## Postup
 
-1. Cibuli fritujeme na sádle po asijském způsobu do výrazně hnědé barvy, ale nespálíme ji.
-2. Přidáme jemně nasekaný česnek a krátce jej rozvoníme v tuku.
-3. Přidáme nakrájené hovězí maso a orestujeme.
-4. Odstavíme z přímého žáru, vmícháme papriku a podlijeme vodou.
-5. Přidáme kmín, sůl, pepř a na sádle opečený chléb již od začátku dušení.
-6. Výchozí množství vody je 1 litr. Hladinu přizpůsobíme velikosti hrnce tak, aby maso vyčnívalo nad hladinu.
-7. Přiklopíme a dusíme v troubě při 140–150 °C přibližně 3 hodiny, do změknutí masa. Chléb se během dušení zcela rozvaří.
+### Samostatná příprava komponent
+
+1. Začínáme masem. Nakrájenou kližku orestujeme na nepatrné vrstvě oleje a přendáme do hrnce určeného k dušení.
+2. Cibuli samostatně fritujeme ve vysoké hladině oleje po asijském způsobu do výrazně hnědé barvy, nikoli do spálení. Přecedíme přes síto, necháme okapat a přidáme k masu.
+3. Použijeme nový olej, necháme jej rozehřát a opečeme chléb nakrájený na kostičky. Hotový chléb vyjmeme, necháme okapat a přidáme do hrnce.
+4. Jeden jemně nasekaný stroužek česneku krátce rozvoníme v rozehřátém oleji. Česnek posbíráme, necháme okapat a přidáme do hrnce. Nenecháme jej spálit.
+
+Jednotlivé komponenty připravujeme odděleně, před každou další várkou vyčkáme na vhodnou teplotu oleje. Do hrnce na dušení přidáváme hotové, okapané suroviny, nikoliv celý objem fritovacího oleje.
+
+### Dušení
+
+5. Mletou papriku krátce rozvoníme v troše tuku mimo přímý žár a ihned podlijeme vodou. Přidáme do hrnce spolu s kmínem, solí a pepřem.
+6. Výchozí celkové množství vody je 1 litr. Hladinu přizpůsobíme velikosti hrnce tak, aby maso vyčnívalo nad hladinu.
+7. Přiklopíme a dusíme v troubě při 140–150 °C přibližně 3 hodiny, do změknutí masa. Chléb je v hrnci od začátku dušení a během přípravy se zcela rozvaří.
 8. Nakonec přidáme rozemnutou majoránku.
 
 **Bez mouky, bez protlaku, bez vývaru.**
