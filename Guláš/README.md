@@ -13,7 +13,7 @@
 | Majoránka | 1–2 lžičky |
 | Starší chléb | 50–80 g |
 | Voda | 1 litr |
-| Sůl | Dle chuti |
+| Sůl | 1 % hmotnosti masa (10 g na 1 kg masa) |
 | Černý pepř | Dle chuti |
 
 ## Postup
@@ -30,6 +30,7 @@ Jednotlivé komponenty připravujeme odděleně, před každou další várkou v
 ### Dušení
 
 5. Do hrnce s připravenými komponentami přidáme přímo mletou papriku, kmín, sůl a pepř a podlijeme vodou. Mletou papriku samostatně nerestujeme ani nerozvoníme v horkém oleji. Nesmí být vystavena vysoké teplotě, při které by zhořkla.
+   Výchozí dávka soli je 1 % hmotnosti syrového masa, tedy 10 g na 1 kg masa. Konečnou slanost případně doladíme po dušení.
 6. Výchozí celkové množství vody je 1 litr. Hladinu přizpůsobíme velikosti hrnce tak, aby maso vyčnívalo nad hladinu.
 7. Přiklopíme a dusíme v troubě při 140–150 °C přibližně 3 hodiny, do změknutí masa. Chléb je v hrnci od začátku dušení a během přípravy se zcela rozvaří.
 8. Nakonec přidáme rozemnutou majoránku.
