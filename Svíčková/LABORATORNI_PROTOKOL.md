@@ -46,6 +46,19 @@ Mrkev, petržel a celer nastrouhat. Zvýšení specifického povrchu usnadní p�
 
 Cibuli fritovat ve vysoké hladině oleje dohněda. Oddělit přes síto, nechat okapat a přidat do reaktoru. Zbylý olej po vychladnutí předat k likvidaci jako použitý kuchyňský olej.
 
+
+### Metrologická kontrola fritování cibule
+
+Teplotu procesního média průběžně kontrolujeme bezkontaktním infračerveným teploměrem s laserovým zaměřovačem. Po vložení cibule sledujeme pokles teploty a následnou obnovu pracovního režimu; vysoká hladina oleje pomáhá udržovat stabilnější tepelný režim, pokud má zdroj dostatečný výkon.
+
+- **Dehydratační fáze:** intenzivní odpařování vody, pozorovatelné podle vývoje parních bublin. S úbytkem vody se mění tepelný režim cibule.
+- **Karamelizační a Maillardova fáze:** s postupující dehydratací a růstem povrchové teploty se rozvíjí hnědnutí a pražené aroma. Karamelizace cukrů a Maillardovy reakce se mohou překrývat; nejde o striktně oddělené teplotní stupně.
+- **Koncové kritérium:** výrazně hnědá cibule bez spálení. Stupeň hnědnutí se vyhodnocuje opticky, nikoli samotným teploměrem. Po dosažení cíle okamžitě oddělit od oleje přes síto a nechat okapat.
+
+> **Metrologický paradox:** Teplotní režim je instrumentálně monitorován, ale koncový stupeň Maillardovy reakce zůstává v kompetenci biologického optického senzoru operátora. Okometrie.
+
+Infračervený teploměr měří povrch v zorném poli, nikoliv objemovou teplotu oleje ani průběh chemických reakcí. Lesklé hladiny, odrazy a pára mohou měření zkreslit. Laser pouze vyznačuje směr měření. Konkrétní teplotní prahy nejsou zatím experimentálně zaznamenány.
+
 ## III. HYDROTERMÁLNÍ EXTRAKCE
 
 Přidat vodu. Nové koření a bobkový list uzavřít do vyjímatelného nerezového extrakčního pouzdra (sítko na čaj). Ponořit do základu, zakrýt reaktor a dusit.

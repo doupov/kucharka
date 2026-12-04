@@ -34,6 +34,19 @@ Kližku segmentovat na kostky a orestovat na minimální hladině lipidového m�
 
 Cibuli samostatně fritovat ve vysoké hladině oleje do výrazně hnědé barvy bez karbonizace. Oddělit pevnou frakci mechanickou filtrací přes síto a nechat okapat.
 
+
+### Metrologická kontrola fritování cibule
+
+Teplotu procesního média průběžně kontrolujeme bezkontaktním infračerveným teploměrem s laserovým zaměřovačem. Po vložení cibule sledujeme pokles teploty a následnou obnovu pracovního režimu; vysoká hladina oleje pomáhá udržovat stabilnější tepelný režim, pokud má zdroj dostatečný výkon.
+
+- **Dehydratační fáze:** intenzivní odpařování vody, pozorovatelné podle vývoje parních bublin. S úbytkem vody se mění tepelný režim cibule.
+- **Karamelizační a Maillardova fáze:** s postupující dehydratací a růstem povrchové teploty se rozvíjí hnědnutí a pražené aroma. Karamelizace cukrů a Maillardovy reakce se mohou překrývat; nejde o striktně oddělené teplotní stupně.
+- **Koncové kritérium:** výrazně hnědá cibule bez spálení. Stupeň hnědnutí se vyhodnocuje opticky, nikoli samotným teploměrem. Po dosažení cíle okamžitě oddělit od oleje přes síto a nechat okapat.
+
+> **Metrologický paradox:** Teplotní režim je instrumentálně monitorován, ale koncový stupeň Maillardovy reakce zůstává v kompetenci biologického optického senzoru operátora. Okometrie.
+
+Infračervený teploměr měří povrch v zorném poli, nikoliv objemovou teplotu oleje ani průběh chemických reakcí. Lesklé hladiny, odrazy a pára mohou měření zkreslit. Laser pouze vyznačuje směr měření. Konkrétní teplotní prahy nejsou zatím experimentálně zaznamenány.
+
 ### Fáze C – aktivace chlebové matrice
 
 Vyměnit procesní olej, vyčkat na vhodnou teplotu a opéct chlebové kostky. Oddělit od oleje a deponovat v reaktoru. Chléb zůstává součástí směsi od začátku dušení.
