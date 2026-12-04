@@ -45,3 +45,7 @@
 Podáváme s rýží.
 
 Množství náplně, vody, jíšky a doba dušení nejsou zatím pevně stanovené.
+
+## Poznámka
+
+Kuchařka začíná mít vlastní technologický rukopis. Francouzská hořčice, vídeňský párek, španělský ptáček, japonské svazování, asijská příprava cibule a český Masox. Globalizace dokončena.
