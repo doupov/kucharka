@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "name": "Pizza",
+  "base": "2 porce",
+  "ingredients": [
+    {
+      "name": "Mouka",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 240
+    },
+    {
+      "name": "Voda",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 200
+    },
+    {
+      "name": "Instantní droždí",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 2.5
+    },
+    {
+      "name": "Sůl",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 5
+    },
+    {
+      "name": "Česnek",
+      "unit": "stroužek",
+      "mode": "discrete",
+      "amount": 1
+    },
+    {
+      "name": "Olivový olej",
+      "unit": "",
+      "mode": "process_only",
+      "note": "Podle potřeby technologie"
+    },
+    {
+      "name": "Rajčatový protlak",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Oregano",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Mozzarella",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Šunka",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Žampiony",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Kukuřice",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Parmazán (volitelný)",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Bazalka (volitelná)",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    }
+  ]
+}

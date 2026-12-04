@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "name": "Shibari Papagayo",
+  "base": "1 kg masa",
+  "ingredients": [
+    {
+      "name": "Hovězí zadní",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 1000
+    },
+    {
+      "name": "Cibule",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 250
+    },
+    {
+      "name": "Dijonská hořčice",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Slanina",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Vejce natvrdo",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Kyselé okurky",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Vídeňské párky",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Voda",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Rýže",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Masox",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Podle skutečného množství vody a návodu na obalu"
+    },
+    {
+      "name": "Tmavá jíška",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Podle hustoty a návodu"
+    },
+    {
+      "name": "Sůl",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Dle chuti"
+    },
+    {
+      "name": "Pepř",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Dle chuti"
+    },
+    {
+      "name": "Olej",
+      "unit": "",
+      "mode": "process_only",
+      "note": "Podle potřeby technologie"
+    },
+    {
+      "name": "Provázek",
+      "unit": "",
+      "mode": "process_only",
+      "note": "Podle potřeby technologie"
+    }
+  ]
+}

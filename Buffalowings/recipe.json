@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "name": "Buffalo wings",
+  "base": "6 křídel (3 + 3)",
+  "ingredients": [
+    {
+      "name": "Kuřecí křídla",
+      "unit": "ks",
+      "mode": "discrete",
+      "amount": 6
+    },
+    {
+      "name": "Máslo celkem",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 40
+    },
+    {
+      "name": "Tabasco Chipotle",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Sriracha",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Niva 45 %",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Smetana",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Hranolky",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Sůl",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Dle chuti"
+    },
+    {
+      "name": "Pepř",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Dle chuti"
+    }
+  ]
+}

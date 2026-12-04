@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "name": "Hovězí guláš",
+  "base": "1 kg masa",
+  "ingredients": [
+    {
+      "name": "Hovězí kližka",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 1000
+    },
+    {
+      "name": "Cibule",
+      "unit": "g",
+      "mode": "range",
+      "min": 750,
+      "max": 1000
+    },
+    {
+      "name": "Olej",
+      "unit": "",
+      "mode": "process_only",
+      "note": "Podle potřeby technologie"
+    },
+    {
+      "name": "Česnek",
+      "unit": "stroužek",
+      "mode": "discrete",
+      "amount": 1
+    },
+    {
+      "name": "Sladká paprika",
+      "unit": "lžíce",
+      "mode": "range",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Kmín",
+      "unit": "lžička",
+      "mode": "linear",
+      "amount": 1
+    },
+    {
+      "name": "Majoránka",
+      "unit": "lžička",
+      "mode": "range",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "Starší chléb",
+      "unit": "g",
+      "mode": "range",
+      "min": 50,
+      "max": 80
+    },
+    {
+      "name": "Voda",
+      "unit": "ml",
+      "mode": "adjustable",
+      "amount": 1000,
+      "note": "Maso musí vyčnívat nad hladinu"
+    },
+    {
+      "name": "Sůl",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 10
+    },
+    {
+      "name": "Pepř",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Dle chuti"
+    }
+  ]
+}

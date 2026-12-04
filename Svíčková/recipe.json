@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "name": "Svíčková",
+  "base": "1 kg masa",
+  "ingredients": [
+    {
+      "name": "Hovězí nebo králičí maso",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 1000
+    },
+    {
+      "name": "Mrkev",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 650
+    },
+    {
+      "name": "Petržel",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 280
+    },
+    {
+      "name": "Celer",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 280
+    },
+    {
+      "name": "Cibule",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 460
+    },
+    {
+      "name": "Slanina",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 150
+    },
+    {
+      "name": "Smetana 35 %",
+      "unit": "g",
+      "mode": "maximum",
+      "amount": 100
+    },
+    {
+      "name": "Voda",
+      "unit": "ml",
+      "mode": "adjustable",
+      "amount": 1000,
+      "note": "Výchozí dávka"
+    },
+    {
+      "name": "Sůl",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 10
+    },
+    {
+      "name": "Nové koření",
+      "unit": "kulička",
+      "mode": "range",
+      "min": 5,
+      "max": 8,
+      "whole": true
+    },
+    {
+      "name": "Bobkový list",
+      "unit": "ks",
+      "mode": "range",
+      "min": 2,
+      "max": 3,
+      "whole": true
+    },
+    {
+      "name": "Pepř",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Dle chuti"
+    },
+    {
+      "name": "Olej",
+      "unit": "",
+      "mode": "process_only",
+      "note": "Podle potřeby technologie"
+    }
+  ]
+}

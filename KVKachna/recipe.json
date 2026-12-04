@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "name": "Kachna pěti vůní",
+  "base": "1 pracovní porce",
+  "notes": "Předpoklad: množství aromat a omáčky v zápisu odpovídají jedné porci; nepotvrzeno.",
+  "ingredients": [
+    {
+      "name": "Kachní prsa",
+      "unit": "g",
+      "mode": "range",
+      "min": 200,
+      "max": 250
+    },
+    {
+      "name": "Badyán",
+      "unit": "ks",
+      "mode": "discrete",
+      "amount": 1
+    },
+    {
+      "name": "Šalotka",
+      "unit": "ks",
+      "mode": "discrete",
+      "amount": 1
+    },
+    {
+      "name": "Uzená paprika",
+      "unit": "lžička",
+      "mode": "linear",
+      "amount": 0.5
+    },
+    {
+      "name": "Česnek celkem",
+      "unit": "stroužek",
+      "mode": "discrete",
+      "amount": 2
+    },
+    {
+      "name": "Zázvor",
+      "unit": "lžička",
+      "mode": "linear",
+      "amount": 1
+    },
+    {
+      "name": "Granulovaný vývar",
+      "unit": "lžička",
+      "mode": "linear",
+      "amount": 1
+    },
+    {
+      "name": "Koření pěti vůní",
+      "unit": "lžička",
+      "mode": "linear",
+      "amount": 1
+    },
+    {
+      "name": "Tmavá sójová omáčka",
+      "unit": "lžička",
+      "mode": "linear",
+      "amount": 1
+    },
+    {
+      "name": "Med",
+      "unit": "lžička",
+      "mode": "linear",
+      "amount": 1
+    },
+    {
+      "name": "Ústřicová omáčka",
+      "unit": "lžička",
+      "mode": "linear",
+      "amount": 2
+    },
+    {
+      "name": "Rýžový ocet",
+      "unit": "lžíce",
+      "mode": "linear",
+      "amount": 1
+    },
+    {
+      "name": "Slunečnicový olej",
+      "unit": "lžíce",
+      "mode": "linear",
+      "amount": 2
+    },
+    {
+      "name": "Hoisin",
+      "unit": "lžíce",
+      "mode": "linear",
+      "amount": 1
+    },
+    {
+      "name": "Sladká sójová omáčka",
+      "unit": "lžíce",
+      "mode": "linear",
+      "amount": 1
+    },
+    {
+      "name": "Sambal",
+      "unit": "lžíce",
+      "mode": "linear",
+      "amount": 2
+    },
+    {
+      "name": "Glutamát sodný",
+      "unit": "lžíce",
+      "mode": "adjustable",
+      "amount": 3,
+      "note": "Experimentální dávka z původního zápisu; ověřit menší množství"
+    },
+    {
+      "name": "Tapiokový škrob",
+      "unit": "lžíce",
+      "mode": "linear",
+      "amount": 2
+    },
+    {
+      "name": "Voda na škrob",
+      "unit": "ml",
+      "mode": "linear",
+      "amount": 200
+    },
+    {
+      "name": "Mrkev",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Červená paprika",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Jarní cibulka",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Bambus",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Kukuřice",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Brokolice (volitelná)",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Žampiony (volitelné)",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Jasmínová rýže",
+      "unit": "",
+      "mode": "unknown",
+      "note": "Množství zatím nezaznamenáno"
+    },
+    {
+      "name": "Sůl",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Dle chuti"
+    }
+  ]
+}
