@@ -29,7 +29,7 @@ Jednotlivé komponenty připravujeme odděleně, před každou další várkou v
 
 ### Dušení
 
-5. Mletou papriku krátce rozvoníme v troše tuku mimo přímý žár a ihned podlijeme vodou. Přidáme do hrnce spolu s kmínem, solí a pepřem.
+5. Do hrnce s připravenými komponentami přidáme přímo mletou papriku, kmín, sůl a pepř a podlijeme vodou. Mletou papriku samostatně nerestujeme ani nerozvoníme v horkém oleji. Nesmí být vystavena vysoké teplotě, při které by zhořkla.
 6. Výchozí celkové množství vody je 1 litr. Hladinu přizpůsobíme velikosti hrnce tak, aby maso vyčnívalo nad hladinu.
 7. Přiklopíme a dusíme v troubě při 140–150 °C přibližně 3 hodiny, do změknutí masa. Chléb je v hrnci od začátku dušení a během přípravy se zcela rozvaří.
 8. Nakonec přidáme rozemnutou majoránku.
