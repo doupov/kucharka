@@ -57,7 +57,20 @@ V [ml] = π × (140 / 2)² × h [mm] / 1000 = 15,3938 × h [mm].
 
 Pro násobek dávky f a jiný vnitřní průměr d [mm] je cílová hladina h [mm] = 1000 × V [ml] × f / (π × (d/2)²), kde V je referenčních 60–75 ml. Platí pouze pro válcovou geometrii; pevné částice vytlačují kapalinu.
 
-## V. AKCEPTAČNÍ KRITÉRIA
+## V. POSTREDUKČNÍ AROMATICKÁ MODULACE (VOLITELNÁ)
+
+Po dosažení optického koncového bodu lze zvolit jednu z alternativ:
+
+| Režim | Aromatizační médium | Cílový senzorický profil |
+|---|---|---|
+| PEP-001-P | Portské víno | Zvýšení sladkosti, ovocné aroma |
+| PEP-001-S | Silně rašelinová skotská whisky | Kouřové aroma připomínající uzení |
+
+Přísadu dávkovat dle chuti do odstaveného reaktoru, následně krátce prohřát na mírném ohřevu bez pokličky. Bez flambování. Cílem je částečná evaporace ethanolu a zachování aromatického profilu, nikoli nová dlouhá redukční fáze. U rašelinové whisky se uplatňují zejména kouřové fenolické látky; u portského zbytkové cukry a vinná aromata.
+
+Koncový bod je senzorický, nikoli analyticky ověřené odstranění ethanolu. Krátký odpar nezaručuje nulový obsah alkoholu. Dávky, časy a výsledný objem po aromatizaci dosud nejsou experimentálně stanoveny. Uvedená geometrická metrologie platí pro základní redukci před touto operací.
+
+## VI. AKCEPTAČNÍ KRITÉRIA
 
 Hnědá šalotka bez hořkosti po spálení, výrazné pepřové aroma, koncentrovaná omáčka požadované hustoty. Praktický optický koncový signál: objevení vrchlíku kuličky pepře nad hladinou. Slanost kontrolovat až na konci. Bez mouky a smetany.
 

@@ -22,9 +22,20 @@ Základní dávka odpovídá 333 ml vývaru; počet porcí zatím není stanoven
 2. Po dosažení požadované barvy ji okamžitě zachráníme přes kovové síto a necháme okapat. Do omáčky přeneseme šalotku, nikoli fritovací olej.
 3. Do čistého rendlíku přidáme fritovanou šalotku, 333 ml hovězího vývaru, 17,5 g zeleného pepře a 40 ml suchého Cabernet Sauvignon.
 4. Bez pokličky redukujeme za mírného varu a průběžného míchání. Ke konci snížíme výkon, aby se koncentrovaná omáčka nepřipálila.
-5. Cílový orientační objem je 60–75 ml. Praktickým signálem konce redukce je objevení vrchlíku kuličky zeleného pepře nad hladinou. Rozhodující je výsledná hustota. Podáváme ke steaku.
+5. Cílový orientační objem je 60–75 ml. Praktickým signálem konce redukce je objevení vrchlíku kuličky zeleného pepře nad hladinou. Rozhodující je výsledná hustota. Podáváme ke steaku, případně po volitelné finální aromatizaci.
 
 Dodatečná sůl není stanovena; slanost hodnotíme až po redukci, protože sůl z vývaru a pepře se koncentruje.
+
+## Volitelná finální aromatizace po redukci
+
+| Varianta | Přísada | Chuťový profil |
+|---|---|---|
+| Porto | Portské víno | Sladší, ovocný a plnější |
+| Peated Scotch | Silně rašelinová (kouřová) skotská whisky | Výrazně kouřový, uzený charakter |
+
+Po dosažení koncového bodu základní redukce odstavíme rendlík ze zdroje tepla, přidáme podle chuti jednu z uvedených přísad a vrátíme na mírný ohřev bez pokličky. Krátce prohřejeme, aby část alkoholu vyprchala a ustoupila jeho ostrá vůně. Neprovádíme flambování ani další dlouhou redukci; cílem je zachovat aromatické látky a požadovanou hustotu. Krátké zahřátí nezaručuje úplné odstranění alkoholu.
+
+Dávka přísady a doba prohřátí zatím nejsou stanoveny. Varianty nejsou povinnou součástí základního receptu ani limitujícími surovinami kalkulačky.
 
 ## Kontrola redukce
 
