@@ -80,6 +80,7 @@ Samotný recipe.json je přenositelný mezi aplikacemi a lze jej sdílet přímo
 | Buffalo wings | [JSON](Buffalowings/recipe.json) | [README](Buffalowings/README.md) |
 | Kachna pěti vůní | [JSON](KVKachna/recipe.json) | [README](KVKachna/README.md) |
 | Pepřová omáčka ke steaku | [JSON](PeprovaOmacka/recipe.json) | [README](PeprovaOmacka/README.md) |
+| Sous vide steak s lanýžovými hranolky a pepřovou omáčkou | [JSON](Steak/recipe.json) | [README](Steak/README.md) |
 
 Kachna: předpoklad jedné základní porce aromat a omáčky není potvrzen. Buffalo wings: základ je šest křídel. Pizza: dvě porce.
 
