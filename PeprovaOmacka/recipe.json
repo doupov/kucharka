@@ -23,17 +23,10 @@
       "amount": 333
     },
     {
-      "name": "Suché červené víno",
+      "name": "Cabernet Sauvignon – suché červené víno",
       "unit": "ml",
       "mode": "linear",
       "amount": 40
-    },
-    {
-      "name": "Bílé víno Chardonnay",
-      "unit": "ml",
-      "mode": "linear",
-      "amount": 40,
-      "note": "Pracovní interpretace: obě vína po 40 ml"
     },
     {
       "name": "Rostlinný olej",
@@ -42,5 +35,5 @@
       "note": "Samostatné fritování šalotky; přebytečný olej oddělit sítem"
     }
   ],
-  "notes": "Pracovní verze: obě vína po 40 ml; potvrzení kombinace čeká. Cílový objem celé omáčky přibližně 60–75 ml na základní dávku, podle hustoty. Hloubku hladiny při změně dávky nebo nádoby přepočítat."
+  "notes": "Cílový objem celé omáčky přibližně 60–75 ml na základní dávku, podle hustoty. Hloubku hladiny při změně dávky nebo nádoby přepočítat."
 }

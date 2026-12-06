@@ -13,11 +13,10 @@ Selektivní termická aktivace šalotky s následnou evaporativní koncentrací 
 | Šalotka | Allium cepa, skupina Aggregatum | 40 g |
 | Zelený pepř | Piper nigrum – Delicias Agucapers S.A. | 17,5 g |
 | Hovězí vývar | Cibule Bistro | 333 ml |
-| Suché červené víno | Vinná matrice A | 40 ml |
-| Chardonnay | Bílá vinná matrice B | 40 ml |
+| Cabernet Sauvignon, suché červené víno | Vinná matrice | 40 ml |
 | Olej | Procesní médium | dle potřeby |
 
-Současné použití obou vín a hmotnost okapaného pepře jsou pracovní předpoklady k potvrzení.
+Hmotnost okapaného pepře je pracovní předpoklad k potvrzení.
 
 ## II. IMERZNÍ TRANSFORMACE ŠALOTKY
 
@@ -29,10 +28,10 @@ Orientační IR profil z předchozích pokusů s cibulí: 89–99 °C dehydratac
 
 K šalotce přidat vývar, zelený pepř a víno. Redukovat v otevřené nádobě za mírného varu, ke konci omezit příkon a míchat.
 
-- Referenční kapalný vstup: 333 ml vývaru; při obou vínech nominálně 413 ml.
+- Referenční kapalný vstup: 333 ml vývaru + 40 ml Cabernet Sauvignon; celkem nominálně 373 ml.
 - Cílový objem: 60–75 ml na základní dávku.
 - Redukce vzhledem k vývaru: 77,48–81,98 %.
-- Redukce vzhledem k součtu kapalných vstupů: 81,84–85,47 %.
+- Redukce vzhledem k součtu kapalných vstupů: 79,89–83,91 %.
 - Poměr vstupního objemu vývaru k cílovému objemu: 4,44–5,55. Nejde o přesně změřenou koncentraci všech látek.
 
 ## IV. GEOMETRICKÁ METROLOGIE
