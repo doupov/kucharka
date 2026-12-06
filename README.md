@@ -79,6 +79,7 @@ Samotný recipe.json je přenositelný mezi aplikacemi a lze jej sdílet přímo
 | Pizza | [JSON](pizza/recipe.json) | [README](pizza/README.md) |
 | Buffalo wings | [JSON](Buffalowings/recipe.json) | [README](Buffalowings/README.md) |
 | Kachna pěti vůní | [JSON](KVKachna/recipe.json) | [README](KVKachna/README.md) |
+| Pepřová omáčka ke steaku | [JSON](PeprovaOmacka/recipe.json) | [README](PeprovaOmacka/README.md) |
 
 Kachna: předpoklad jedné základní porce aromat a omáčky není potvrzen. Buffalo wings: základ je šest křídel. Pizza: dvě porce.
 
@@ -97,3 +98,4 @@ Alternativní pseudovědecké zpracování stejných receptů:
 - [GUL-001 – Hovězí guláš](Gul%C3%A1%C5%A1/LABORATORNI_PROTOKOL.md)
 - [SVC-001 – Svíčková](Sv%C3%AD%C4%8Dkov%C3%A1/LABORATORNI_PROTOKOL.md)
 - [SHP-001 – Shibari Papagayo](shibari_papagayo/LABORATORNI_PROTOKOL.md)
+- [PEP-001 – Pepřová omáčka ke steaku](PeprovaOmacka/LABORATORNI_PROTOKOL.md)

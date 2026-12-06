@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "name": "Pepřová omáčka ke steaku",
+  "base": "1 dávka z 333 ml vývaru",
+  "ingredients": [
+    {
+      "name": "Šalotka",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 40
+    },
+    {
+      "name": "Zelený pepř – Delicias Agucapers S.A.",
+      "unit": "g",
+      "mode": "linear",
+      "amount": 17.5,
+      "note": "Pracovní předpoklad: okapaný pepř"
+    },
+    {
+      "name": "Hovězí vývar – Cibule Bistro",
+      "unit": "ml",
+      "mode": "linear",
+      "amount": 333
+    },
+    {
+      "name": "Suché červené víno",
+      "unit": "ml",
+      "mode": "linear",
+      "amount": 40
+    },
+    {
+      "name": "Bílé víno Chardonnay",
+      "unit": "ml",
+      "mode": "linear",
+      "amount": 40,
+      "note": "Pracovní interpretace: obě vína po 40 ml"
+    },
+    {
+      "name": "Rostlinný olej",
+      "unit": "",
+      "mode": "process_only",
+      "note": "Samostatné fritování šalotky; přebytečný olej oddělit sítem"
+    }
+  ],
+  "notes": "Pracovní verze: obě vína po 40 ml; potvrzení kombinace čeká. Cílový objem celé omáčky přibližně 60–75 ml na základní dávku, podle hustoty. Hloubku hladiny při změně dávky nebo nádoby přepočítat."
+}
