@@ -36,6 +36,16 @@ K šalotce přidat vývar, zelený pepř a víno. Redukovat v otevřené nádob�
 
 ## IV. GEOMETRICKÁ METROLOGIE
 
+### Integrovaný biometrický hladinoměr – *Piper nigrum*
+
+Koncový bod evaporativní koncentrace je v praxi detekován opticky: z horké kapalné matrice začne vystupovat sférický vrchlík zrna zeleného pepře o orientačním průměru 4–5 mm. Surovina zde současně plní funkci referenčního délkového etalonu. Pozorování se provádí ideálně při zklidněné hladině.
+
+Povrchové napětí a smáčení vytvářejí lokální meniskus; jeho geometrie závisí na kontaktním úhlu a vlastnostech horké omáčky. Viditelnost vrchlíku proto není přesným měřením výšky volné hladiny. Předpokládá se dosednutí zrna na dno bez podložení ostatními pevnými složkami. Rozptyl průměrů zrn a dynamika varu omezují přesnost. Při jiném průměru nádoby nebo změně dávky je nutné cílovou výšku přepočítat; stejný optický signál nemusí odpovídat stejnému stupni redukce.
+
+> Metrologická inovace: senzor je jedlý, bez napájení a součástí surovinové matice. Kalibrace dosud neprovedena.
+
+### Geometrický model
+
 Válcový reaktor, vnitřní průměr 140 mm:
 
 V [ml] = π × (140 / 2)² × h [mm] / 1000 = 15,3938 × h [mm].
@@ -49,6 +59,6 @@ Pro násobek dávky f a jiný vnitřní průměr d [mm] je cílová hladina h [m
 
 ## V. AKCEPTAČNÍ KRITÉRIA
 
-Hnědá šalotka bez hořkosti po spálení, výrazné pepřové aroma, koncentrovaná omáčka požadované hustoty. Slanost kontrolovat až na konci. Bez mouky a smetany.
+Hnědá šalotka bez hořkosti po spálení, výrazné pepřové aroma, koncentrovaná omáčka požadované hustoty. Praktický optický koncový signál: objevení vrchlíku kuličky pepře nad hladinou. Slanost kontrolovat až na konci. Bez mouky a smetany.
 
 Pro další iteraci zaznamenat konečnou hmotnost celé omáčky, hmotnost šalotky po fritování, čas redukce a senzorickou hustotu při stejné teplotě. Čas a teplotní profil šalotky zatím nejsou změřeny.

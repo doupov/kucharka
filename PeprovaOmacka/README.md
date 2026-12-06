@@ -22,11 +22,19 @@ Základní dávka odpovídá 333 ml vývaru; počet porcí zatím není stanoven
 2. Po dosažení požadované barvy ji okamžitě zachráníme přes kovové síto a necháme okapat. Do omáčky přeneseme šalotku, nikoli fritovací olej.
 3. Do čistého rendlíku přidáme fritovanou šalotku, 333 ml hovězího vývaru, 17,5 g zeleného pepře a 40 ml suchého Cabernet Sauvignon.
 4. Bez pokličky redukujeme za mírného varu a průběžného míchání. Ke konci snížíme výkon, aby se koncentrovaná omáčka nepřipálila.
-5. Cílový orientační objem je 60–75 ml. Rozhodující je výsledná hustota. Podáváme ke steaku.
+5. Cílový orientační objem je 60–75 ml. Praktickým signálem konce redukce je objevení vrchlíku kuličky zeleného pepře nad hladinou. Rozhodující je výsledná hustota. Podáváme ke steaku.
 
 Dodatečná sůl není stanovena; slanost hodnotíme až po redukci, protože sůl z vývaru a pepře se koncentruje.
 
 ## Kontrola redukce
+
+### Kulička pepře jako vestavěný hladinoměr
+
+Zelený pepř má v použité šarži orientační průměr 4–5 mm. Během redukce sledujeme okamžik, kdy se v hladině horké omáčky objeví vrchlík kuličky pepře ležící na dně. Přesná poloha viditelného rozhraní závisí na smáčení pepře, povrchovém napětí, menisku a pohybu hladiny při varu. Pozorování je vhodné provést při krátkém zklidnění hladiny.
+
+Kulička je praktický optický indikátor výšky hladiny, nikoli kalibrované měřidlo. Předpokladem je, že leží na dně, nikoli na šalotce nebo jiné kuličce a není nadnášena prouděním. První viditelný vrchlík odpovídá přibližně výšce průměru kuličky nebo o něco nižší hladině. Rozsah 4–5 mm je empirický odhad, nikoli přesně změřená výška.
+
+### Přepočet výšky na objem
 
 Pro nádobu s vnitřním průměrem 140 mm a rovným dnem platí V = π × 70² × h / 1000, kde h je v mm a V v ml. Každý milimetr hladiny představuje přibližně 15,39 ml.
 
