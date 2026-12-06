@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "name": "Sous vide steak s lanýžovými hranolky a pepřovou omáčkou",
+  "base": "1 steak (1 porce)",
+  "ingredients": [
+    {
+      "name": "Hovězí steak",
+      "unit": "ks",
+      "mode": "discrete",
+      "amount": 1
+    },
+    {
+      "name": "Hranolky",
+      "unit": "g",
+      "mode": "unknown",
+      "note": "Množství nezaznamenáno"
+    },
+    {
+      "name": "Klíčky čínské ředkvičky",
+      "unit": "g",
+      "mode": "unknown",
+      "note": "Množství nezaznamenáno"
+    },
+    {
+      "name": "Klíčky vojtěšky",
+      "unit": "g",
+      "mode": "unknown",
+      "note": "Množství nezaznamenáno"
+    },
+    {
+      "name": "Klíčky brokolice",
+      "unit": "g",
+      "mode": "unknown",
+      "note": "Množství nezaznamenáno"
+    },
+    {
+      "name": "Lanýžová sůl",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Dle chuti"
+    },
+    {
+      "name": "Grana Padano, strouhaný",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Dle chuti"
+    },
+    {
+      "name": "Pepřová omáčka",
+      "unit": "",
+      "mode": "to_taste",
+      "note": "Samostatný recept PeprovaOmacka"
+    },
+    {
+      "name": "Slunečnicový olej",
+      "unit": "",
+      "mode": "process_only",
+      "note": "Na finální opečení"
+    }
+  ],
+  "notes": "Sous vide 65 °C / 24 h; finální opečení 200 °C. Omáčka: PeprovaOmacka."
+}
