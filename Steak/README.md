@@ -1,5 +1,7 @@
 # Sous vide steak s lanýžovými hranolky a pepřovou omáčkou
 
+![Sous vide steak s lanýžovými hranolky, pepřovou omáčkou a klíčky](steak.webp)
+
 ## Suroviny
 
 | Surovina | Množství |
